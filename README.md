@@ -12,7 +12,7 @@
 
 ## 👩‍💻 About Me
 
-I'm a **System Analyst and .NET Developer** with **12+ years of experience** designing, developing, and supporting enterprise applications within the financial services industry.
+I'm a **System Analyst and .NET Developer** with **14+ years of experience** designing, developing, and supporting enterprise applications within the financial services industry.
 
 My expertise includes **C#, ASP.NET, SQL Server, REST APIs, system architecture, production support, and Agile software development**. I enjoy solving complex business problems, modernising legacy systems, and building reliable, scalable software that delivers business value.
 
@@ -20,8 +20,8 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 
 - 💼 System Analyst
 - 💼 Senior .NET Developer
-- 💼 Application Support Specialist
-- 💼 Software Engineer
+- 💼 Application/Technical Consultant
+- 💼 Senior Software Engineer
 
 ---
 
