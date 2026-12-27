@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Hnin Ei Phyu</h1>
 
-<h3 align="center">System Analyst | Senior .NET Developer | Application Support Specialist</h3>
+<h3 align="center">System Analyst | Senior .NET Developer | Senior Software Engineer</h3>
 
 <p align="center">
   <a href="https://github.com/hnineiphyu">
@@ -27,7 +27,7 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 
 ## 🚀 Professional Highlights
 
-- 💻 12+ years of enterprise software development experience
+- 💻 14+ years of enterprise software development experience
 - 🏦 Extensive financial services domain knowledge
 - 🔧 Strong background in application support and Level 3 production support
 - ⚡ Modernised legacy VB6 and Classic ASP applications to .NET
