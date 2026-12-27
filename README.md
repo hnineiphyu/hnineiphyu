@@ -114,13 +114,8 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 
 | Project | Description | Technologies |
 |---------|-------------|--------------|
-| **Movie Recommandation System** | Hybrid Movie Recommendation System Using NLP-Based Content Analysis and SVD Collaborative Filtering| Python Programming,Natural Language Processing (NLP), Singular Value Decomposition (SVD),
-Content-Based Filtering |
-| **Legacy System Modernisation** | Migrated enterprise applications from VB6 and Classic ASP to modern .NET solutions. | C#, .NET, Classic ASP, SQL Server |
-| **SQL Server Migration** | Led SQL Server migration and converted legacy DTS packages into SSIS solutions. | SQL Server, SSIS |
-| **Cash Management & Currency Conversion** | Designed financial processing modules supporting real-time CFD transactions. | C#, SQL Server |
-| **Production Support & System Enhancement** | Delivered Level 3 production support, debugging, performance tuning and system enhancements. | SQL Server, .NET |
-
+| **Movie Recommandation System** | Hybrid Movie Recommendation System Using NLP-Based Content Analysis and SVD Collaborative Filtering| Python Programming,Natural Language Processing (NLP), Singular Value Decomposition (SVD),Content-Based Filtering |
+| **AUT Research Project(dissertation)** | Stock Price Prediction Using an ARIMA–Attention LSTM Hybrid Model with Residual Learning | Python Programming, Deep Learning, Time series|
 ---
 
 ## 🎓 Education
