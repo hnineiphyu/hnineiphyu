@@ -42,7 +42,7 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 
 ## 🌱 Currently Learning
 
-- Microsoft Azure
+- Microsoft Azure, AWS
 - Cloud Architecture
 - Advanced .NET Development
 - Software Architecture
@@ -114,8 +114,16 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 
 | Project | Description | Technologies |
 |---------|-------------|--------------|
-| **Movie Recommandation System** | Hybrid Movie Recommendation System Using NLP-Based Content Analysis and SVD Collaborative Filtering| Python Programming,Natural Language Processing (NLP), Singular Value Decomposition (SVD),Content-Based Filtering |
-| **AUT Research Project(dissertation)** | Stock Price Prediction Using an ARIMA–Attention LSTM Hybrid Model with Residual Learning | Python Programming, Deep Learning, Time series|
+| **[Movie Recommendation System](https://github.com/hnineiphyu/AI_Movie_Recommendation_System)**| Hybrid Movie Recommendation System Using NLP-Based Content Analysis and SVD Collaborative Filtering| Python Programming,Natural Language Processing (NLP), Singular Value Decomposition (SVD),Content-Based Filtering |
+| **AUT Research Project(dissertation)** | Stock Price Prediction Using an ARIMA–Attention LSTM Hybrid Model with Residual Learning | Python Programming, Deep Learning, Time series, Prophet, LSTM, ARIMA-Attention LSTM hybrid Model|
+---
+## 📌 Technical Projects
+
+> A collection of hands-on projects developed to strengthen and demonstrate my practical skills in software development, cloud technologies, API security and automated testing.
+
+| Project | Description | Technologies |
+|---|---|---|
+| **[JWT Authentication Demo](https://github.com/hnineiphyu/JWTAuthDemo)** | RESTful Web API implementing JWT authentication, refresh token management, database integration and automated unit testing. | C#, ASP.NET Core, Entity Framework Core, JWT, TDD |
 ---
 
 ## 🎓 Education
