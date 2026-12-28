@@ -124,6 +124,7 @@ I'm currently completing my **Master of Computer and Information Sciences** at *
 | Project | Description | Technologies |
 |---|---|---|
 | **[JWT Authentication Demo](https://github.com/hnineiphyu/JWTAuthDemo)** | RESTful Web API implementing JWT authentication, refresh token management, database integration and automated unit testing. | C#, ASP.NET Core, Entity Framework Core, JWT, TDD |
+| **[AWS S3 File Management API](https://github.com/hnineiphyu/AWS-S3-File-Management-API)** | RESTful Web API for cloud-based file management, incorporating SOLID principles, dependency injection, file validation, exception handling, logging and automated unit testing. | C#, ASP.NET Core, AWS S3, AWS SDK, SOLID, DI, Unit Testing |
 ---
 
 ## 🎓 Education
